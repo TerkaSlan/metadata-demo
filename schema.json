@@ -1,0 +1,7 @@
+{
+  "title": "Digitized Newspaper Metadata",
+  "fields": [
+    {"name": "title", "type": "string"},
+    {"name": "date", "type": "string"}
+  ]
+}
